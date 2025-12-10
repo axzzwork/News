@@ -1,0 +1,29 @@
+header .container{
+    display: flex;
+    align-items: center;
+
+    width: 80%;
+    height: 7vh;
+
+    background-color: aqua;
+}
+
+header .img-container{
+    display: flex;
+    flex: 1;
+
+    height: 80%;
+    margin-left: 10%;
+}
+header .logo{
+    height: 100%;
+    aspect-ratio: 1/1;
+}
+header ul{
+    display: flex;
+    flex: 1;
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+}
