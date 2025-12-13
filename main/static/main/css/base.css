@@ -1,7 +1,18 @@
 :root{
-    --bg: #fff;
+    --bg: #e7ecef;
+    --accent: #6096ba;
+    --darkaccent: #274c77;
+    --brightaccent: #a3cef1;
+    --add: #8b8c89;
+    --text: #2e302b;
+
 }
 body {
+    width: 100%;
+    min-width: 320px;
+    min-height: 100%;
+    overflow: hidden;
+
     margin: 0;
     font-size: clamp(14px, 1.5vw, 18px);
     

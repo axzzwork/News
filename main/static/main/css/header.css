@@ -1,14 +1,17 @@
+header{
+    background-color: var(--accent);
+}
 header .container{
     display: flex;
     align-items: center;
 
     width: 80%;
-    height: 7vh;
+    height: 10vh;
+    margin: 0 auto;
 
-    background-color: gray;
 }
 
-header .img-container{
+.header__img-container{
     display: flex;
     flex: 1;
 
@@ -18,12 +21,24 @@ header .img-container{
 header .logo{
     height: 100%;
     aspect-ratio: 1/1;
+    
 }
 header ul{
     display: flex;
     flex: 1;
+    justify-content: end;
     padding: 0;
-    margin: 0;
+    margin-right: 10%;
+
+    gap: 2rem;
 
     list-style: none;
+    
+}
+
+.header__nav-link{
+    text-decoration: none;
+    color: var(--text);
+    
+    font-size: clamp(1.5rem, 2vw, 2.5rem);
 }

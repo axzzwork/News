@@ -2,8 +2,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="{% static 'main/css/header.css' %}">
     <link rel="stylesheet" href='{% static "main/css/base.css" %}'>
+    <link rel="stylesheet" href="{% static 'main/css/header.css' %}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{title}}{% endblock %}</title>
@@ -11,12 +11,14 @@
 <body>
     <header>
         <div class="container">
-            <div class="img-container">
-                <img src="{% static 'main/img/logo.svg' %}" alt="logo" class="logo">
+            <div class="header__img-container">
+                <a href="{% url 'home' %}" class="header__logo">
+                    <img src="{% static 'main/img/logo.svg' %}" alt="logo" class="logo">
+                </a>
             </div>
             <ul>
-                <li><a href="{% url 'home' %}">Home</a></li>
-                <li><a href="{% url 'test' %}">Test</a></li>
+                <li><a href="{% url 'home' %}" class="header__nav-link">Home</a></li>
+                <li><a href="{% url 'test' %}" class="header__nav-link">Test</a></li>
             </ul>
         </div>
     </header>
