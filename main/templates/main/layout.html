@@ -4,6 +4,7 @@
 <head>
     <link rel="stylesheet" href='{% static "main/css/base.css" %}'>
     <link rel="stylesheet" href="{% static 'main/css/header.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{title}}{% endblock %}</title>
@@ -24,9 +25,14 @@
     </header>
     <main>
         <div class="container">
-            {% block content %}
+            <div class="main__content">
+                {% block content %}
 
-            {% endblock %}
+                {% endblock %}
+            </div>
+            <div class="main__sidebar">
+                a
+            </div>
         </div>
     </main>
     <footer>
